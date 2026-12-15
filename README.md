@@ -48,11 +48,11 @@ I built **[RinkDraw](https://www.rinkdraw.com)**, a free, browser-based tool tha
 
 ## 📺 Latest YouTube Videos
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [Racked &amp; Stacked: My Infrastructure Top 10 from Microsoft Ignite 2026](https://www.youtube.com/watch?v=k4N1bxVbaZ8)
 - [RinkDraw: The Free Curling Team Selection Tool](https://www.youtube.com/watch?v=UGI0UG6Vnpo)
 - [SQL Server 2016 Extended Security Updates](https://www.youtube.com/shorts/vTM0WThD2bE)
 - [Azure Quotas, Alerts, and Quota Groups Explained](https://www.youtube.com/watch?v=1ZQ3h3Bg6uI)
 - [Terraform Plan and Apply: Beginner’s Guide](https://www.youtube.com/watch?v=Dt4plj1zKjU)
-- [Estimate Azure Costs from Terraform with Infracost](https://www.youtube.com/watch?v=XHGSV0Z5iu0)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 
 ▶ [...more YouTube videos](https://www.youtube.com/channel/techielass?sub_confirmation=1)
