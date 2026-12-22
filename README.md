@@ -35,11 +35,11 @@ I built **[RinkDraw](https://www.rinkdraw.com)**, a free, browser-based tool tha
 ## 📘 Latest Blog Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Creating Azure Arc ESU Licences with Terraform and AzAPI](https://www.techielass.com/azure-arc-esu-licences-terraform/)
 - [Azure Infrastructure Top 10 from Ignite 2026](https://www.techielass.com/azure-infrastructure-top-10-ignite-2026/)
 - [Azure Cost Visibility: Why It&#39;s Only the Beginning of Cost Management](https://www.techielass.com/azure-cost-visibility/)
 - [Copilot Chat vs Copilot Cowork](https://www.techielass.com/copilot-chat-vs-copilot-cowork/)
 - [SQL Server 2016 End of Support: ESU dates, pricing and what to do next](https://www.techielass.com/sql-server-2016-end-of-support-esu-dates-pricing-and-what-to-do-next/)
-- [Dev Containers in VS Code: Why every project needs one](https://www.techielass.com/dev-containers-vscode-infrastructure-engineers/)
 <!-- BLOG-POST-LIST:END -->
 
 ▶ [...more blog articles](https://www.techielass.com)
